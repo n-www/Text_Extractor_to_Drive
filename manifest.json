@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Text Extractor to Drive",
+  "version": "1.0",
+  "permissions": ["scripting", "identity", "tabs", "alarms"],
+  "host_permissions": ["https://sites.google.com/type.jp/fellow-wiki/*", "https://www.googleapis.com/*"],
+  "oauth2": {
+    "client_id": "572650996200-vnikhna01732k706plhjpfcj14qkqu9f.apps.googleusercontent.com",
+    "scopes": ["https://www.googleapis.com/auth/drive.file"]
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "key": "MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDSJgsaXZckc1NVRiMDZn+YRl2sWsraXf1K7hRjgKN4pAILHimM2Zieu+Yq/IfBiVOn/h+oAVDLVgmsIo76lgGqLp+OE50qLxMJJAd9rbWEHLfdfn6Ga3Sq2AHis37RtJwwPHqVrVAFJpIRgzLGjFVXe1C4YnjolXYyGqcvFZo2A1w2+hCUDS8pCPVLY1C8BTKGWeBGaP0B47uAL+B9qwYqqFXouD7EwZB5GjEOjwu7LDYE0Hf6TKIQMdIcCXSAHl6GqsIjvlzIqleSwA8LhuVRHj4StvvTs/ruV1cxCJQD8oGyETzS7yaouGXFkK8AGm29/N02j8HhC7ZV0uNCP98PAgMBAAECggEAATRqoQV+nuYEpJHvyyoN1lnuomctIfdZsK0jBe3eAgx6FWEXLHYdLQTuLShXLcG4Ew7DVNbz8sQwXN0gJCTFJ2MuwLMxOpxlVYqnDOmvdP/dJfujYOlUOQnxH667wD9y0lmvjab5kHcjSPOPUGOCtk+t0DenKTmdjv7VQ6yyB6E7NeELf0xKgEQTKeeEUpqOPlBSTUR72IWVgxYEQj8wWbtfN2Il1DLFxsMeGppE1J+P8qrWPJZ5K1pMq/mywctMY+/y+A5XpI+IESKY2CtBgrEIL+SMBbELTdiFytwYlCelRbaYDKT5QUTgykjm3HAb8BYtDaix/PUZ8lLO9+vDYQKBgQDzvVd6Pxlr16nvuH25QTOp3fk50AhVH4IKHqzygLLDhbCZSLuc6fRRyZdq2FJnczMdxNYvYQhXQaNZejBLXq+NpO8uPaehgPBIBQuYQS/48s0UzuvWUHBACmCixOWnmFwl34z6yFj+0BFObgJTtN8EadFSs+OUefdmcBIOp4c0twKBgQDcuCWj65TlyRgooTqCwwd3UrlkjWXupUCTI4k3ZX+LBVPBwYPipBO8LgaQeh6oikjpkNFemY/MMNdDfio7MSn4JKo30CuSj7xbzU0axTWoRHHaLhLYc+/stJSjtjCLTN7Hhq8NzYonfHrb87O7hlY3KdkAA1SeW29jj/hoD87AaQKBgBY6qXS7tnzQYW48fDLeEHEojmdIYsooonp7y7geJq+QTMfeC0ZHTAH9ibKz4egPaJUJc6NEjTcwBE7PxwHIs+gOJ8Ym11fyY3eeBi2vnElvE2cXbAjSszoT+DZAENXVHmpR1hC1HvC2Vy24+Ltbno9Pe0i4oUPUT8zm4a62dq1HAoGBANalpsVQ9064T+xDT1mXPQ2Hv4/QCs8YmkH9jxX2eSDDn36QKSghlKeuwueCO4qAYQPzuAkdocBbxxx196/00fHmBjudEKLJcc59S3y7SMFJPseFgwJJTYyO2PaU2YS+zvCPRHJR7wcTgY+h4qp9rB6dbdEbbBFMrnjOrC7XIKPxAoGAYq/kxJ/nmiM90WTd8LYpJJiWLae4B72yFqR/Q/CL+bcNvt24oJcUqKKuFrXj3ODKfhl9AHNS9o6Y5484Gl1XpT1cwXm9eqJVQeGoWwQM/tOsSbLj12fILJviO61M56Q3FmvCMhWs7iM1bWvTMbmIfbPC7Ic44QyF04z3PGBI7vw="
+}
